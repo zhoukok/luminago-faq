@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "categories": [
     {
       "id": "partner_models",
@@ -71,8 +71,8 @@
             "zh": "投影仪的 AirPlay 页面显示「Active state: Inactivated」(未激活),投不了屏怎么办?"
           },
           "a": {
-            "en": "This means the screen mirroring function on the projector has not been activated yet. It is not a problem with your iPhone or the Lumina Go app, and reconnecting or changing Wi-Fi usually won't fix it.\nPlease contact support@luminago.app with your projector model, its serial number and a photo of this page, and our team will look into it.",
-            "zh": "这表示投影仪上的投屏功能还没有激活,不是你的 iPhone 或 Lumina Go App 的问题,反复连接或更换 Wi-Fi 通常解决不了。\n请联系 support@luminago.app,附上投影仪型号、序列号和这个页面的照片,我们来处理。"
+            "en": "This means the screen mirroring function on the projector has not been activated yet. It is not a problem with your iPhone or the Lumina Go app, and reconnecting or changing Wi-Fi usually won't fix it.\nPlease contact support@luminago.app with your projector model, its serial number, the MAC address (shown in the activation message on the projector, if it appears) and a photo of this page, and our team will look into it.",
+            "zh": "这表示投影仪上的投屏功能还没有激活,不是你的 iPhone 或 Lumina Go App 的问题,反复连接或更换 Wi-Fi 通常解决不了。\n请联系 support@luminago.app,附上投影仪型号、序列号、MAC 地址(如果投影仪弹出激活提示,上面会显示)和这个页面的照片,我们来处理。"
           }
         }
       ]
